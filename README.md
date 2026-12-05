@@ -1,4 +1,5 @@
-<img width="1280" height="1856" alt="Item Identifier" src="https://github.com/user-attachments/assets/1f941fda-3906-420f-aab8-a278df916cbd" />
+
+<img width="896" height="371" alt="image" src="https://github.com/user-attachments/assets/a15d2d42-4c51-4c69-b581-14d7ea1ff6ba" />
 
 # Morphs Item Identifier 
 ### High-Performance Computer Vision, Colorimetry & Hardware Viewfinder Suite
